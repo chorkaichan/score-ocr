@@ -1,0 +1,11 @@
+# Package Managers
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Git Submodules
+chorallib-i18n/
+
+# score-lab overlay: 生成データ・キャッシュ（gitignore 済み）
+scripts/score-lab-overlay/out/
+static/score-lab/dev/

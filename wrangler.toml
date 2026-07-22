@@ -1,0 +1,19 @@
+# score-ocr — Cloudflare Workers デプロイ設定
+#
+# このアプリは R2 を presigned URL（aws4fetch）経由で操作するため、
+# D1 / R2 のバインディングは不要。必要なシークレットは .dev.vars（ローカル）
+# および `wrangler secret put`（本番）で設定する（README 参照）。
+name = "score-ocr"
+
+main = "./.cloudflare/worker.js"
+assets.directory = ".cloudflare/public"
+assets.binding = "ASSETS"
+
+build.command = "NODE_OPTIONS=--max-old-space-size=4096 npm run build"
+
+compatibility_date = "2025-01-15"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[observability.logs]
+enabled = true

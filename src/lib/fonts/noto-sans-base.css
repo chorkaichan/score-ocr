@@ -1,0 +1,4 @@
+/* Base fonts: Noto Sans (Latin, Cyrillic, Greek, etc.) - always loaded */
+@import '@fontsource/noto-sans/400.css';
+@import '@fontsource/noto-sans/500.css';
+@import '@fontsource/noto-sans/700.css';
